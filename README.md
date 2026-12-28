@@ -29,6 +29,9 @@ Week 4 Day 1 assignment. An n8n workflow that picks up my latest 5 unread Gmail 
 ## Result
 ![Summary email](screenshots/summary-email.png)
 
+## Demo video
+[Watch the 44-second walkthrough](video/Unread-Email-Summariser.mp4). It is a silent walkthrough made from the screenshots, not a live screen recording.
+
 ## Import it
 n8n → Workflows → Import from File → `Unread Email Summariser.json`. Then connect your own Gmail OAuth2 and Gemini credentials, and change the **To** address in the Send node (`your-email@gmail.com` is a placeholder).
 
